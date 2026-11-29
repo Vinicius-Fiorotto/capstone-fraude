@@ -111,19 +111,19 @@ Ambas são exportadas com to_csv(..., index=False), sem a coluna de índice.
 
 **1. Quem não entrega nenhum documento frauda muito mais:** 16% de fraude, contra 4% de quem entrega.
 
-![Taxa de fraude por entrega de documento](3.images\entrega_documentos.png)
+![Taxa de fraude por entrega de documento](https://github.com/Vinicius-Fiorotto/capstone-fraude/blob/main/3.images/entrega_documentos.png)
 
 **2. O Brasil tem a maior taxa de fraude:** 5,5%, contra 3,7% da Argentina e 2,5% dos outros países.
 
-![Taxa de fraude por país](3.images\fraude_por_pais.png)
+![Taxa de fraude por país](https://github.com/Vinicius-Fiorotto/capstone-fraude/blob/main/3.images/fraude_por_pais.png)
 
 **3. A madrugada concentra as fraudes:** em vários dias, a taxa passa de 15% nesse horário.
 
-![Taxa de fraude por dia e hora](3.images\heatmap_fraude_hora_dia.png)
+![Taxa de fraude por dia e hora](https://github.com/Vinicius-Fiorotto/capstone-fraude/blob/main/3.images/fraude_por_pais.png)
 
 **4. As fraudes custam um pouco mais**, com mediana de R$ 26 contra R$ 20, mas com bastante sobreposição.
 
-![Valor da compra por classe](3.images\valor_por_classe.png)
+![Valor da compra por classe](https://github.com/Vinicius-Fiorotto/capstone-fraude/blob/main/3.images/valor_por_classe.png)
 
 **5. Nenhum score sozinho explica a fraude:** a maior correlação, a do score do modelo atual, é de apenas 0,17. A fraude aparece na combinação de vários sinais.
 
