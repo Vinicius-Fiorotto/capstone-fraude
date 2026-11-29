@@ -32,6 +32,7 @@ Depois da limpeza, os dados foram separados em duas bases, ligadas pela coluna `
 │   ├── 02_limpeza-dados.ipynb
 │   ├── 03_analise-univariada.ipynb
 │   ├── 04_analise-bivariada.ipynb
+│   ├── 05_imagens-analises.ipynb
 ├── 3.images/
 ├── pyproject.toml
 └── uv.lock
@@ -118,7 +119,7 @@ Ambas são exportadas com to_csv(..., index=False), sem a coluna de índice.
 
 **3. A madrugada concentra as fraudes:** em vários dias, a taxa passa de 15% nesse horário.
 
-![Taxa de fraude por dia e hora](C:\Users\vinic\OneDrive\Desktop\Pós Graduação\03-Python\capstone-fraude\capstone-fraude\3.images\heatmap_fraude_hora_dia.png)
+![Taxa de fraude por dia e hora](3.images\heatmap_fraude_hora_dia.png)
 
 **4. As fraudes custam um pouco mais**, com mediana de R$ 26 contra R$ 20, mas com bastante sobreposição.
 
